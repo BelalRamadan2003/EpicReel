@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- EpicReel Color Palette -->
+    <color name="epicreel_dark_bg">#121212</color>
+    <color name="epicreel_card_bg">#1E1E1E</color>
+    <color name="epicreel_text_primary">#FFFFFF</color>
+    <color name="epicreel_text_secondary">#B0B0B0</color>
+    <color name="epicreel_accent">#E53935</color> <!-- Red accent -->
+    <color name="epicreel_star">#FFD700</color> <!-- Gold for ratings -->
+    <color name="epicreel_divider">#424242</color>
+</resources>
